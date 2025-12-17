@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Profile Page - Lab 3</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header class="navbar">
+    <nav>
+        <a href="#">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#contact">Message Me</a>
+    </nav>
+</header>
+
+<section id="main-content">
+
+    <!-- LEFT COLUMN -->
+    <div class="left-column">
+        <img src="hanni.jfif" class="profile-img" alt="Profile Photo">
+
+        <h1 class="name">Earlkin Pham</h1>
+        <p id="jobTitle" class="job-title">BS Information Technology Student</p>
+
+        <!-- EMAIL UNDER JOB TITLE -->
+        <p class="email-under">
+            <a href="mailto:earlkinpham@gmail.com">earlkinpham@gmail.com</a>
+        </p>
+
+        <button id="editJobBtn">Edit Job Title</button>
+        <button id="themeBtn">Toggle Dark Mode</button>
+
+        <!-- CONTACT CARD -->
+        <section class="contact">
+            <h2>Contact</h2>
+            <p>Email: <a href="mailto:earlkinpham@gmail.com">earlkinpham@gmail.com</a></p>
+            <p>Phone: 0912-345-6789</p>
+            <p>Facebook: <a href="https://facebook.com/earlkinpham">facebook.com/earlkinpham</a></p>
+        </section>
+    </div>
+
+    <!-- RIGHT COLUMN -->
+    <div class="right-column">
+
+        <button id="toggleSkillsBtn">Hide Skills</button>
+
+        <section id="skillsSection" class="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>Mamaw Mag Mahal</li>
+                <li>Masarap Mag Luto</li>
+                <li>Natutulog nang naka-dilat mata</li>
+                <li>ML Player</li>
+            </ul>
+        </section>
+
+        <section id="about" class="about">
+            <h2>About Me</h2>
+            <p>Simpleng tao lang.</p>
+        </section>
+
+        <section id="contact" class="message-form">
+            <h2>Send Me a Message</h2>
+
+            <form onsubmit="return validateForm()">
+                <input type="text" id="nameField" placeholder="Imong Ngalan">
+                <input type="email" id="emailField" placeholder="Imong Email">
+
+                <textarea id="msgBox" maxlength="200" placeholder="Imong Mensahe"></textarea>
+                <p>Characters left: <span id="counter">200</span></p>
+
+                <input type="submit" value="Send">
+            </form>
+        </section>
+
+    </div>
+</section>
+
+<footer>
+    <p id="dateDisplay"></p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,227 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    background: #dcdcdc;
+    color: #333;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #ffd7e4;
+    padding: 18px 0;
+    text-align: center;
+}
+
+.navbar a {
+    color: #333;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* MAIN CONTAINER */
+#main-content {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 40px;
+    display: flex;
+    gap: 40px;
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 20px 45px rgba(0,0,0,0.12);
+}
+
+/* LEFT COLUMN */
+.left-column {
+    flex: 1;
+    text-align: center;
+}
+
+.profile-img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+}
+
+.name {
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.job-title {
+    color: #777;
+    font-size: 14px;
+}
+
+/* EMAIL UNDER NAME */
+.email-under {
+    margin-bottom: 18px;
+}
+
+.email-under a {
+    color: #0077ff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* CONTACT CARD */
+/* CONTACT CARD – REFINED SIZE & SPACING */
+.contact {
+    margin-top: 18px;
+    padding: 16px 18px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+    text-align: center;
+}
+
+/* Contact title */
+.contact h2 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+/* Contact text */
+.contact p {
+    font-size: 13px;          
+    margin-bottom: 6px;          
+    color: #555;
+    line-height: 1.4;
+}
+
+/* Links */
+.contact a {
+    color: #4a90ff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.contact a:hover {
+    text-decoration: underline;
+}
+
+
+/* BUTTONS */
+button,
+input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background: #ffa4c2;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 10px 0;
+}
+
+/* RIGHT COLUMN */
+.right-column {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.right-column section {
+    background: #fff;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+}
+
+/* SKILLS */
+.skills ul {
+    list-style: none;
+}
+
+.skills li {
+    background: #f1f1f1;
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+}
+
+/* FORM */
+.message-form input,
+.message-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    border: 1px solid #bbb;
+}
+
+::placeholder {
+    color: #777;
+    opacity: 1;
+}
+
+/* FOOTER */
+footer {
+    margin-top: 40px;
+    padding: 25px 0;
+    text-align: center;
+    background: #ffd7e4;
+}
+
+/* =======================
+   DARK MODE
+   ======================= */
+.dark-mode {
+    background: #151515;
+    color: #f2f2f2;
+}
+
+.dark-mode #main-content,
+.dark-mode section,
+.dark-mode .contact {
+    background: #1e1e1e;
+}
+
+.dark-mode h1,
+.dark-mode .contact h2 {
+    color: #f2f2f2;
+}
+.dark-mode .contact p {
+    color: #cccccc;
+}
+
+.dark-mode li,
+.dark-mode span,
+.dark-mode .contact a {
+    color: #ffb6cf;
+}
+
+.dark-mode .job-title {
+    color: #ccc;
+}
+
+.dark-mode input,
+.dark-mode textarea {
+    background: #2a2a2a;
+    color: #fff;
+    border: 1px solid #444;
+}
+
+.dark-mode ::placeholder {
+    color: #bbb;
+}
+
+.dark-mode .skills li {
+    background: #2b2b2b;
+}
+
+.dark-mode footer,
+.dark-mode .navbar {
+    background: #1a1a1a;
+}
